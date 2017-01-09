@@ -8,4 +8,5 @@ To enable it:
     #define DS18B20
 
 Define the Arduino Pin where is the Bus connected.
+
     #define ONE_WIRE_BUS 10
