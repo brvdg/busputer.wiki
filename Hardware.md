@@ -1,5 +1,7 @@
 # Hardware
 
+Informations for hardware which can be use.
+
 
 ## Arduino
 https://learn.adafruit.com/adafruit-feather-m0-adalogger/overview
