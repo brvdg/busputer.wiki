@@ -7,6 +7,7 @@ following Libraries are needed to compile the Busbuter source.
 - https://github.com/adafruit/Adafruit_FONA
 - https://github.com/olikraus/u8glib/
 - https://github.com/greiman/SdFat
+- https://github.com/adafruit/Adafruit_SleepyDog
 
 
 
