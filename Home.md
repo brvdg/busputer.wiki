@@ -2,7 +2,7 @@ Welcome to the busputer wiki!
 
 # Configuring Arduino
 
-following Libraries are needed to compile the Busbuter source.
+following Libraries are needed to compile the BusPuter source.
 
 - https://github.com/adafruit/Adafruit_FONA
 - https://github.com/olikraus/u8glib/
